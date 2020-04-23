@@ -1,0 +1,10 @@
+- Specify the package name, implement `-p` flag
+- More XML schema element support
+- Namespace support
+- Fetch remote namespace definition
+- Generate set/get API for the class
+- Generate marshal/unmarshal and encode/decode API for struct
+- Support generating independent code file mode, each class is defined in different files
+- Data validation support
+- Unit test case with asserting
+- Publish complex XSD test sets
