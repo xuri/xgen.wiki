@@ -1,4 +1,4 @@
-- Specify the package name, implement `-p` flag
+- Support XML schema annotation element
 - More XML schema element support
 - Namespace support
 - Fetch remote namespace definition
