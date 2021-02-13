@@ -1,4 +1,4 @@
-If you are an individual user and have enjoyed the productivity of using Excelize, consider donating as a sign of appreciation - like buying me coffee once in a while.
+If you are an individual user and have enjoyed the productivity of using xgen, consider donating as a sign of appreciation - like buying me coffee once in a while.
 
 **Bitcoin Address:** `15k9CoJ1PB9hRvahocyi7FkcUXbQeKDEWC`
 
